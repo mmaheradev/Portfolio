@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mahesh Bhoi | Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Mahesh Bhoi is a Full Stack Developer and Computer Engineering student building responsive, user-friendly web experiences with HTML, CSS, JavaScript, Node.js, Express and MongoDB."
+    />
+    <meta name="theme-color" content="#080808" />
+    <link rel="canonical" href="https://mmahera-dev.github.io/Portfolio/" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mahesh Bhoi | Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Portfolio of Mahesh Bhoi: web design, frontend, backend and full stack development."
+    />
+    <meta
+      property="og:url"
+      content="https://mmahera-dev.github.io/Portfolio/"
+    />
+    <meta
+      property="og:image"
+      content="https://mmahera-dev.github.io/Portfolio/assets/og-image.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <script>
+      document.documentElement.classList.add("js");
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("theme") || "dark";
+      } catch (e) {
+        document.documentElement.dataset.theme = "dark";
+      }
+      // Failsafe: never leave content hidden / loader stuck if main.js fails
+      setTimeout(function () {
+        if (window.__appStarted) return;
+        document.documentElement.classList.add("ready");
+        document.documentElement.classList.remove("js");
+      }, 4000);
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"
+    ></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <svg class="sprite-svg" width="0" height="0" aria-hidden="true">
+      <defs>
+        <symbol id="i-layout" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="18" height="18" rx="2" />
+          <path d="M3 9h18M9 21V9" />
+        </symbol>
+        <symbol id="i-code" viewBox="0 0 24 24">
+          <path d="m16 18 6-6-6-6M8 6l-6 6 6 6" />
+        </symbol>
+        <symbol id="i-server" viewBox="0 0 24 24">
+          <rect x="2" y="3" width="20" height="7" rx="2" />
+          <rect x="2" y="14" width="20" height="7" rx="2" />
+          <path d="M6 6.5h.01M6 17.5h.01" />
+        </symbol>
+        <symbol id="i-layers" viewBox="0 0 24 24">
+          <path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5" />
+        </symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+          />
+        </symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24">
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24">
+          <path d="M7 17 17 7M8 7h9v9" />
+        </symbol>
+        <symbol id="i-up" viewBox="0 0 24 24">
+          <path d="m18 15-6-6-6 6" />
+        </symbol>
+      </defs>
+    </svg>
+
+    <div id="loader" aria-hidden="true"><span>LOADING<span class="loader-dot"></span></span><i></i></div>
+    <div id="progress"></div>
+    <div id="glow" aria-hidden="true"></div>
+    <div id="cur" aria-hidden="true"></div>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header id="hd">
+      <div class="wrap bar">
+        <a class="logo" href="#home">Portfolio<b>.</b></a>
+        <nav id="nav" aria-label="Primary">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="theme" class="ib" aria-label="Toggle dark/light theme">
+          <svg class="sun"><use href="#i-sun" /></svg
+          ><svg class="moon"><use href="#i-moon" /></svg>
+        </button>
+        <button
+          id="burger"
+          class="ib"
+          aria-label="Menu"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero">
+        <div class="orb o1"></div>
+        <div class="orb o2"></div>
+        <div class="wrap">
+          <p class="eyebrow" data-h>HELLO, I'M</p>
+          <h1 class="name" aria-label="Mahesh">
+            <span aria-hidden="true">B</span><span aria-hidden="true">H</span>
+            <span aria-hidden="true">O</span><span aria-hidden="true">I</span>&nbsp
+            <span aria-hidden="true">M</span><span aria-hidden="true">A</span>
+            <span aria-hidden="true">H</span><span aria-hidden="true">E</span>
+            <span aria-hidden="true">S</span><span aria-hidden="true">H</span>
+          </h1>
+          <p class="role" data-h>
+            <span id="typed">Full Stack Developer</span><i class="caret"></i>
+          </p>
+          <p class="lead" data-h>
+            A passionate programmer and web developer working across front-end
+            and back-end, with a strong eye for design and a commitment to
+            seamless user experiences.
+          </p>
+          <div class="cta" data-h>
+            <a class="btn pri" href="#projects" data-mag>Explore My Work</a
+            ><a
+              class="btn"
+              id="resume"
+              href="./assets/MaheshBhoi_Resume.pdf"
+              download
+              data-mag
+              >Download Resume</a
+            >
+          </div>
+        </div>
+        <a class="scroll" href="#about" aria-label="Scroll down"><i></i></a>
+      </section>
+
+      <section id="about">
+        <div class="wrap split">
+          <figure class="photo rv">
+            <img
+              src="./assets/Profile.png"
+              width="800"
+              height="1000"
+              alt="Portrait of Mahesh Bhoi"
+              loading="lazy"
+            />
+          </figure>
+          <div>
+            <p class="eyebrow rv">ABOUT ME</p>
+            <h2 class="rv">
+              Building clean, fast and friendly web experiences.
+            </h2>
+            <p class="rv">
+              Hi, I'm Mahesh, a passionate programmer and web developer with
+              expertise in front-end and back-end development. I specialize in
+              crafting visually appealing, functional websites, and I'm always
+              learning new tools to raise the quality of my code. My goal is to
+              grow as a full stack developer building modern products end to
+              end.
+            </p>
+            <p class="rv">
+              <b>Education:</b> Diploma in Computer Engineering, K.J. Institute
+              of Engineering &amp; Technology.
+            </p>
+            <div class="stats rv">
+              <div><b data-count="2">0</b><span>Years of experience</span></div>
+              <div><b data-count="12">0</b><span>Technologies</span></div>
+              <div><b data-count="6">0</b><span>Featured projects</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services">
+        <div class="wrap">
+          <p class="eyebrow rv">SERVICES</p>
+          <h2 class="rv">What I can build for you</h2>
+          <div class="grid4">
+            <article class="card rv">
+              <svg><use href="#i-layout" /></svg>
+              <h3>Web Design</h3>
+              <p>
+                Clean, responsive layouts tailored to your brand, with seamless
+                experiences on every device.
+              </p>
+            </article>
+            <article class="card rv">
+              <svg><use href="#i-code" /></svg>
+              <h3>Frontend Development</h3>
+              <p>
+                Fast, accessible interfaces built with semantic HTML, modern CSS
+                and JavaScript.
+              </p>
+            </article>
+            <article class="card rv">
+              <svg><use href="#i-server" /></svg>
+              <h3>Backend Development</h3>
+              <p>
+                Robust APIs and data layers with Node.js, Express, MySQL and
+                MongoDB.
+              </p>
+            </article>
+            <article class="card rv">
+              <svg><use href="#i-layers" /></svg>
+              <h3>Full Stack Development</h3>
+              <p>
+                Complete web applications from interface to database, delivered
+                end to end.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="wrap">
+          <p class="eyebrow rv">SKILLS &amp; TECHNOLOGIES</p>
+          <h2 class="rv">My toolbox</h2>
+          <div class="grid3">
+            <div class="card rv">
+              <h3>Frontend</h3>
+              <ul class="chips">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>Next.js</li>
+                <li>React.js</li>
+              </ul>
+            </div>
+            <div class="card rv">
+              <h3>Backend</h3>
+              <ul class="chips">
+                <li>PHP</li>
+                <li>Python</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+              </ul>
+            </div>
+            <div class="card rv">
+              <h3>Databases</h3>
+              <ul class="chips">
+                <li>MySQL</li>
+                <li>MongoDB</li>
+                <li>Supabase</li>
+                <li>Firebase</li>
+                <li>PostgreSQL</li>
+              </ul>
+            </div>
+            <div class="card rv">
+              <h3>Tools</h3>
+              <ul class="chips">
+                <li>GitHub</li>
+                <li>VS Code</li>
+                <li>Antigravity</li>
+              </ul>
+            </div>
+             <div class="card rv">
+              <h3>UI/UX Design</h3>
+              <ul class="chips">
+                <li>Figma</li>
+                <li>Sketch</li>
+                <li>Adobe XD</li>
+              </ul>
+            </div>
+             <div class="card rv">
+              <h3>Cloud Platforms</h3>
+              <ul class="chips">
+                <li>AWS</li>
+                <li>Microsoft Azure</li>
+                <li>Google Cloud Platform</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="wrap">
+          <p class="eyebrow rv">FEATURED PROJECTS</p>
+          <h2 class="rv">Selected work</h2>
+          <div class="projects">
+            <article class="card proj rv">
+              <div class="thumb t1"><span>PX</span></div>
+              <div class="pb">
+                <h3>PixelCart</h3>
+                <p>A full-stack e-commerce application.</p>
+                <ul class="chips">
+                  <li>Full Stack</li>
+                  <li>E-commerce</li>
+                </ul>
+                <div class="cta">
+                  <span class="btn dis" aria-disabled="true"
+                    >Live demo coming soon</span
+                  ><a
+                    class="btn"
+                    href="https://github.com/mmaheradev"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub <svg><use href="#i-arrow" /></svg
+                  ></a>
+                </div>
+              </div>
+            </article>
+            <article class="card proj rv">
+              <div class="thumb t2"><span>NX</span></div>
+              <div class="pb">
+                <h3>Nexus</h3>
+                <p>
+                  A MERN social media platform with authentication, posts,
+                  follows, chat, stories and an admin panel.
+                </p>
+                <ul class="chips">
+                  <li>MongoDB</li>
+                  <li>Express</li>
+                  <li>React</li>
+                  <li>Node.js</li>
+                </ul>
+                <div class="cta">
+                  <span class="btn dis" aria-disabled="true"
+                    >Live demo coming soon</span
+                  ><a
+                    class="btn"
+                    href="https://github.com/mmaheradev"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub <svg><use href="#i-arrow" /></svg
+                  ></a>
+                </div>
+              </div>
+            </article>
+            <article class="card proj rv">
+              <div class="thumb t3"><span>BL</span></div>
+              <div class="pb">
+                <h3>Blog Platform</h3>
+                <p>A full-stack blog with comments.</p>
+                <ul class="chips">
+                  <li>Express</li>
+                  <li>MongoDB</li>
+                  <li>Vanilla JS</li>
+                </ul>
+                <div class="cta">
+                  <span class="btn dis" aria-disabled="true"
+                    >Live demo coming soon</span
+                  ><a
+                    class="btn"
+                    href="https://github.com/mmaheradev"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub <svg><use href="#i-arrow" /></svg
+                  ></a>
+                </div>
+              </div>
+            </article>
+            <article class="card proj rv">
+              <div class="thumb t1"><span>SP</span></div>
+              <div class="pb">
+                <h3>Student Management System</h3>
+                <p>A web-based application to manage student records, attendance, academic performance, and student information efficiently.</p>
+                <ul class="chips">
+                  <li>Full Stack</li>
+                  <li>Student Management System</li>
+                </ul>
+                <div class="cta">
+                  <span class="btn dis" aria-disabled="true"
+                    >Live demo coming soon</span
+                  ><a
+                    class="btn"
+                    href="https://github.com/mmaheradev"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub <svg><use href="#i-arrow" /></svg
+                  ></a>
+                </div>
+              </div>
+            </article>
+            <article class="card proj rv">
+              <div class="thumb t1"><span>LMS</span></div>
+              <div class="pb">
+                <h3>Library Management System</h3>
+                <p>A system to manage books, student memberships, book issuing, returns, and library records digitally.</p>
+                <ul class="chips">
+                  <li>Full Stack</li>
+                  <li>Library Management</li>
+                </ul>
+                <div class="cta">
+                  <span class="btn dis" aria-disabled="true"
+                    >Live demo coming soon</span
+                  ><a
+                    class="btn"
+                    href="https://github.com/mmaheradev"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub <svg><use href="#i-arrow" /></svg
+                  ></a>
+                </div>
+              </div>
+            </article>
+            <article class="card proj rv">
+              <div class="thumb t1"><span>APMS</span></div>
+              <div class="pb">
+                <h3>Academic Project Management System</h3>
+                <p>A platform to manage academic projects, track progress, assign tasks, and organize project submissions efficiently.</p>
+                <ul class="chips">
+                  <li>Full Stack</li>
+                  <li>Academic Project</li>
+                </ul>
+                <div class="cta">
+                  <span class="btn dis" aria-disabled="true"
+                    >Live demo coming soon</span
+                  ><a
+                    class="btn"
+                    href="https://github.com/mmaheradev"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub <svg><use href="#i-arrow" /></svg
+                  ></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="journey">
+        <div class="wrap">
+          <p class="eyebrow rv">EXPERIENCE &amp; EDUCATION</p>
+          <h2 class="rv">My journey</h2>
+          <ol class="tl">
+            <li class="rv">
+              <h3>Diploma in Computer Engineering</h3>
+              <p>K.J. Institute of Engineering &amp; Technology</p>
+            </li>
+            <li class="rv">
+              <h3>Full-Stack Development Intern</h3>
+              <p>Thiranex.ai</p>
+            </li>
+            <li class="rv">
+              <h3>Project-based full stack learning</h3>
+              <p>
+                Building progressively complex apps with Node.js, Express and
+                MongoDB.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="wrap">
+          <p class="eyebrow rv">CONTACT</p>
+          <h2 class="rv">Let's Work Together</h2>
+          <div class="split c">
+            <div class="rv">
+              <p>
+                Have an idea or a project in mind? Send a message or connect
+                with me on social media. I'll get back to you as soon as
+                possible.
+              </p>
+
+              <ul class="links">
+                <li>
+                    <i class="fas fa-envelope"></i>
+                  <a href="mailto:mehramahesh135@gmail.com"
+                    >Email</a
+                  >
+                </li>
+                <li>
+                    <i class="fab fa-github"></i>
+                  <a
+                    href="https://github.com/mmaheradev"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub</a
+                  >
+                </li>
+                <li>
+                    <i class="fab fa-linkedin"></i>
+                  <a
+                    href="https://www.linkedin.com/in/mahesh-bhoi/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >LinkedIn</a
+                  >
+                </li>
+                <li>
+                    <i class="fab fa-instagram"></i>
+                  <a
+                    href="https://www.instagram.com/mmaherax?stkn=YjQ5d25kajV4aHU0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Instagram</a
+                  >
+                </li>
+                <li>
+                  <i class="fab fa-whatsapp"></i>
+                  <a
+                    href="https://wa.me/919427124708?s=t"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >WhatsApp</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <form
+              id="form"
+              class="card rv"
+              novalidate
+            >
+              <label class="fld"
+                >Name<input name="name" autocomplete="name" required /><small
+                  class="err"
+                ></small
+              ></label>
+              <label class="fld"
+                >Email<input
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required /><small class="err"></small
+              ></label>
+              <label class="fld"
+                >Subject<input name="subject" required /><small
+                  class="err"
+                ></small
+              ></label>
+              <label class="fld"
+                >Message<textarea name="message" rows="5" required></textarea
+                ><small class="err"></small
+              ></label>
+              <input
+                   type="text"
+                 name="website"
+                 aria-label="Leave this field blank"
+                 tabindex="-1"
+                 autocomplete="off"
+                  class="website-field"
+                    />
+              <button class="btn pri" type="submit" data-mag>
+                Send message
+              </button>
+              <p id="status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">© 2026 Mahesh Bhoi. All rights reserved.</div>
+    </footer>
+    <a id="top" href="#home" aria-label="Back to top"
+      ><svg><use href="#i-up" /></svg
+    ></a>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
