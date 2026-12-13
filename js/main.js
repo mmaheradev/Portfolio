@@ -90,7 +90,7 @@
   const st = $('#status');
   const btn = $('button', f);
 
-  const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwxGZzPtpgle_re3wGOM2PGN4KsO5voRCATr5709hk/dev";
+  const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxQYMB9hw-A302VW3GOzm3zKI6aZY6_AZ0XVgxweUt6tkHnAqD9_95fz8L5mck4F-s/exec";
 
   const msg = (t, k) => {
     st.textContent = t;
