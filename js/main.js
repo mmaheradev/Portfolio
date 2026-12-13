@@ -147,7 +147,7 @@
       });
 
       msg(
-        'Submission request sent. Please check your Google Sheet.',
+        'Submission request sent.',
         'ok'
       );
 
