@@ -2,7 +2,7 @@
 
 A responsive, single-page personal portfolio for **Mahesh Bhoi**, a Full Stack Developer and Computer Engineering diploma graduate. The site showcases his background, services, technical skills, featured projects, experience and education timeline, resume download, and contact form.
 
-**Live Site:** [https://mmahera-dev.github.io/Portfolio/](https://www.google.com/search?q=https%3A%2F%2Fmmahera-dev.github.io%2FPortfolio%2F)
+**Live Site:** [https://mmaheradev.github.io/Portfolio/](https://portfolio.maheramaheshn.workers.dev/)
 
 ## Features
 
