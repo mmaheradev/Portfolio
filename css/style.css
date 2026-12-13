@@ -124,7 +124,6 @@ h3 {
 }
 
 p {
-    width: 110%;
     text-align: justify;
     max-width: 60ch;
     color: var(--mu);
